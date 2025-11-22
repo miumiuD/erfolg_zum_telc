@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LinguaFlash - German Master",
+  "description": "A gamified, aesthetically pleasing flashcard app for learning German. Features study modes, podcast auto-play, and AI-generated content.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "user_id": "Duan",
+    "user_password": "13530369879",
+    "learning_streak_days": 12,
+    "total_learning_minutes": 540,
+    "total_words_mastered": 180,
+    "avatar": "🦉"
+  },
+  {
+    "user_id": "Zhang",
+    "user_password": "123",
+    "learning_streak_days": 3,
+    "total_learning_minutes": 150,
+    "total_words_mastered": 45,
+    "avatar": "🦊"
+  },
+  {
+    "user_id": "Liu",
+    "user_password": "456",
+    "learning_streak_days": 27,
+    "total_learning_minutes": 1210,
+    "total_words_mastered": 360,
+    "avatar": "🐼"
+  }
+]
